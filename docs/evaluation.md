@@ -44,5 +44,5 @@ These customers bought many new products each, so finding 4% of them with ten pi
 
 - One shop, mostly wholesale customers, 2009–11.
 - The 90-day window is long; a weekly campaign would need a shorter one.
-- Returns are subtracted from the customer facts, not from the outcome.
+- Spend is counted before returns; returns enter only as a fact about each customer (the share of their purchases sent back).
 - A probability of buying is not a reason to treat a customer differently on price or service.
