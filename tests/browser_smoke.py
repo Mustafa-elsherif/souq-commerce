@@ -39,6 +39,7 @@ def exercise(page, port, width, shot=None):
     page.wait_for_function("document.querySelector('#d-title').textContent.includes('14911')")
     assert page.evaluate("document.documentElement.scrollWidth") <= width
     if shot:
+        page.fill("#find", "")
         page.goto(f"http://127.0.0.1:{port}/#12748", wait_until="networkidle")
         page.wait_for_timeout(900)
         page.evaluate("window.scrollTo({top: 0, behavior: 'instant'})")
