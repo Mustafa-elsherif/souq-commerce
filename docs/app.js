@@ -109,7 +109,9 @@
     });
     $("picks").replaceChildren(...c.picks.map((p) => {
       const li = el("li", undefined, p.bought ? "hit" : "");
-      li.append(el("span", p.name));
+      const text = el("span", p.name);
+      text.append(el("small", "because they bought " + p.because));
+      li.append(text);
       if (p.bought) li.append(el("em", "bought"));
       return li;
     }));

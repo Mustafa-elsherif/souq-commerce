@@ -22,6 +22,7 @@ def exercise(page, port, width, shot=None):
     page.wait_for_function("document.querySelector('#t-customers').textContent !== '–'")
     assert page.locator("#people-list button").count() == 120
     assert page.locator("#picks li").count() == 6
+    assert "because they bought" in page.inner_text("#picks li >> nth=0")
     assert page.locator("#weeks polyline").count() == 2
     assert page.locator("#scatter circle").count() == 700
     assert page.locator("#quality li").count() == 5
