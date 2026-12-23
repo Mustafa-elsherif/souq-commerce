@@ -123,6 +123,14 @@ class ALS:
     def scores(self, rows: np.ndarray) -> np.ndarray:
         return self.customer[rows] @ self.product.T
 
+    def because(self, owned: np.ndarray, pick: int) -> int:
+        """Of the products a customer owns, the one whose taste vector is closest to the
+        pick: a short, honest reason to show beside it."""
+        vectors = self.product[owned]
+        target = self.product[pick]
+        norms = np.linalg.norm(vectors, axis=1) * np.linalg.norm(target)
+        return int(owned[np.argmax(vectors @ target / np.where(norms == 0, 1, norms))])
+
 
 def top(scores: np.ndarray, b: Baskets, rows: np.ndarray, k: int = 10) -> np.ndarray:
     """The k best products per customer, never one they have already bought."""

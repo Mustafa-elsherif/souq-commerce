@@ -104,9 +104,12 @@ def recommend(args, out) -> int:
     picks = rec.top(model.scores(rows), b, rows, k=args.top)[0]
     later = b.new.get(int(rows[0]), set())
     print(f"For customer {args.id}, products not yet bought, as of {args.day}:", file=out)
+    owned = b.bought[rows[0]].indices
     for j in picks:
         mark = "  (bought in the next 90 days)" if j in later else ""
+        reason = b.names.get(b.products[model.because(owned, j)], "").title()
         print(f"  {b.products[j]:>8}  {b.names.get(b.products[j], '')}{mark}", file=out)
+        print(f"            because they bought: {reason}", file=out)
     return 0
 
 
