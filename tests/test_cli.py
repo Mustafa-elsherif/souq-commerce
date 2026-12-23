@@ -35,7 +35,8 @@ def test_top_and_customer_agree():
 
 def test_recommend_never_repeats_a_bought_product():
     code, text = run("recommend", "12748", "--top", "5")
-    assert code == 0 and len(text.splitlines()) == 6
+    lines = text.splitlines()
+    assert code == 0 and len(lines) == 11 and all("because" in x for x in lines[2::2])
 
 
 def test_unknown_customers_and_bad_days_fail_cleanly(capsys):

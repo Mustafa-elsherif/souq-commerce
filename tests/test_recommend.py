@@ -36,3 +36,10 @@ def test_scores_for_evaluation():
     b = toy()
     out = r.evaluate(np.array([[2, 3]]), b, np.array([0]))
     assert out == {"customers": 1, "hit_rate_at_2": 1.0, "precision_at_2": 0.5, "recall_at_2": 1.0}
+
+
+def test_because_names_an_owned_product_of_the_same_taste():
+    b = toy()
+    model = r.ALS.fit(b.bought, factors=4, reg=0.1, alpha=5, rounds=20)
+    owned = b.bought[0].indices
+    assert model.because(owned, 2) in set(owned) and model.because(owned, 2) in (0, 1)
