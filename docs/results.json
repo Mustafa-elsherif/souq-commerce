@@ -1,0 +1,312 @@
+{
+  "cleaning": {
+    "lines": {
+      "sale": 1003340,
+      "stock move": 5962,
+      "service": 5820,
+      "duplicate": 11812,
+      "return": 17914,
+      "overlap": 22523
+    },
+    "value": {
+      "service": -71901.95,
+      "duplicate": 54228.42,
+      "return": -716425.97,
+      "overlap": 377488.45,
+      "sale": 19643861.62,
+      "stock move": 0.0
+    },
+    "sales_with_a_customer": {
+      "lines": 776579,
+      "customers": 5852,
+      "products": 4620,
+      "invoices": 36594
+    },
+    "sales_without_a_customer": 226761
+  },
+  "validation": {
+    "cutoff": "2011-06-11",
+    "training_cutoffs": 10,
+    "training_rows": 37506,
+    "customers": 4951,
+    "models": {
+      "Next 90 days like the last 90": {
+        "returning": {
+          "auc": 0.7147,
+          "auc_ci95": [
+            0.7007,
+            0.7292
+          ],
+          "brier": 0.2775,
+          "calibration_error": 0.2771,
+          "mean_forecast": 0.4011,
+          "actual_share": 0.3203
+        },
+        "spend": {
+          "forecast_total": 1755304.99,
+          "actual_total": 1653282.02,
+          "total_ratio": 1.0617,
+          "mean_abs_error": 281.79,
+          "spearman": 0.5013,
+          "top_tenth_capture": 0.6412,
+          "top_tenth_capture_ci95": [
+            0.5721,
+            0.7009
+          ]
+        }
+      },
+      "BG/NBD and Gamma-Gamma": {
+        "returning": {
+          "auc": 0.8238,
+          "auc_ci95": [
+            0.8108,
+            0.835
+          ],
+          "brier": 0.1564,
+          "calibration_error": 0.0733,
+          "mean_forecast": 0.3923,
+          "actual_share": 0.3203
+        },
+        "spend": {
+          "forecast_total": 1914933.9,
+          "actual_total": 1653282.02,
+          "total_ratio": 1.1583,
+          "mean_abs_error": 293.71,
+          "spearman": 0.5494,
+          "top_tenth_capture": 0.662,
+          "top_tenth_capture_ci95": [
+            0.5967,
+            0.7161
+          ]
+        }
+      },
+      "Trees": {
+        "returning": {
+          "auc": 0.8069,
+          "auc_ci95": [
+            0.7936,
+            0.8188
+          ],
+          "brier": 0.1557,
+          "calibration_error": 0.0333,
+          "mean_forecast": 0.3412,
+          "actual_share": 0.3203
+        },
+        "spend": {
+          "forecast_total": 1462606.78,
+          "actual_total": 1653282.02,
+          "total_ratio": 0.8847,
+          "mean_abs_error": 270.67,
+          "spearman": 0.516,
+          "top_tenth_capture": 0.6603,
+          "top_tenth_capture_ci95": [
+            0.5935,
+            0.7151
+          ]
+        }
+      },
+      "Trees with the window's season": {
+        "returning": {
+          "auc": 0.8123,
+          "auc_ci95": [
+            0.7994,
+            0.8239
+          ],
+          "brier": 0.1706,
+          "calibration_error": 0.1213,
+          "mean_forecast": 0.4416,
+          "actual_share": 0.3203
+        },
+        "spend": {
+          "forecast_total": 2109122.91,
+          "actual_total": 1653282.02,
+          "total_ratio": 1.2757,
+          "mean_abs_error": 309.05,
+          "spearman": 0.5298,
+          "top_tenth_capture": 0.6727,
+          "top_tenth_capture_ci95": [
+            0.6093,
+            0.7258
+          ]
+        }
+      }
+    },
+    "probabilistic_parameters": {
+      "r": 0.73657,
+      "alpha": 69.80146,
+      "a": 0.13874,
+      "b": 5.54209,
+      "p": 2.57735,
+      "q": 3.4614,
+      "gamma": 381.73928
+    }
+  },
+  "test": {
+    "cutoff": "2011-09-10",
+    "training_cutoffs": 13,
+    "training_rows": 51972,
+    "customers": 5256,
+    "models": {
+      "Next 90 days like the last 90": {
+        "returning": {
+          "auc": 0.6877,
+          "auc_ci95": [
+            0.6764,
+            0.7006
+          ],
+          "brier": 0.2976,
+          "calibration_error": 0.2789,
+          "mean_forecast": 0.3621,
+          "actual_share": 0.4351
+        },
+        "spend": {
+          "forecast_total": 1829580.45,
+          "actual_total": 2808039.41,
+          "total_ratio": 0.6516,
+          "mean_abs_error": 415.79,
+          "spearman": 0.4803,
+          "top_tenth_capture": 0.5626,
+          "top_tenth_capture_ci95": [
+            0.4933,
+            0.6317
+          ]
+        }
+      },
+      "BG/NBD and Gamma-Gamma": {
+        "returning": {
+          "auc": 0.8006,
+          "auc_ci95": [
+            0.7886,
+            0.8125
+          ],
+          "brier": 0.1848,
+          "calibration_error": 0.0765,
+          "mean_forecast": 0.3586,
+          "actual_share": 0.4351
+        },
+        "spend": {
+          "forecast_total": 1862357.73,
+          "actual_total": 2808039.41,
+          "total_ratio": 0.6632,
+          "mean_abs_error": 392.79,
+          "spearman": 0.578,
+          "top_tenth_capture": 0.6055,
+          "top_tenth_capture_ci95": [
+            0.5387,
+            0.6631
+          ]
+        }
+      },
+      "Trees": {
+        "returning": {
+          "auc": 0.7965,
+          "auc_ci95": [
+            0.7842,
+            0.8079
+          ],
+          "brier": 0.1912,
+          "calibration_error": 0.1042,
+          "mean_forecast": 0.331,
+          "actual_share": 0.4351
+        },
+        "spend": {
+          "forecast_total": 1723323.57,
+          "actual_total": 2808039.41,
+          "total_ratio": 0.6137,
+          "mean_abs_error": 384.86,
+          "spearman": 0.5675,
+          "top_tenth_capture": 0.6136,
+          "top_tenth_capture_ci95": [
+            0.5499,
+            0.6682
+          ]
+        }
+      },
+      "Trees with the window's season": {
+        "returning": {
+          "auc": 0.7939,
+          "auc_ci95": [
+            0.7813,
+            0.8048
+          ],
+          "brier": 0.1828,
+          "calibration_error": 0.0426,
+          "mean_forecast": 0.4723,
+          "actual_share": 0.4351
+        },
+        "spend": {
+          "forecast_total": 2684263.72,
+          "actual_total": 2808039.41,
+          "total_ratio": 0.9559,
+          "mean_abs_error": 424.39,
+          "spearman": 0.5592,
+          "top_tenth_capture": 0.5918,
+          "top_tenth_capture_ci95": [
+            0.5269,
+            0.6528
+          ]
+        }
+      }
+    },
+    "probabilistic_parameters": {
+      "r": 0.68412,
+      "alpha": 66.79543,
+      "a": 0.16071,
+      "b": 3.33291,
+      "p": 2.5286,
+      "q": 3.55002,
+      "gamma": 396.46109
+    }
+  },
+  "recommendations": {
+    "validation_grid": {
+      "32 factors, alpha 5": {
+        "customers": 1478,
+        "hit_rate_at_10": 0.3708,
+        "precision_at_10": 0.0588,
+        "recall_at_10": 0.0463
+      },
+      "32 factors, alpha 15": {
+        "customers": 1478,
+        "hit_rate_at_10": 0.3173,
+        "precision_at_10": 0.0495,
+        "recall_at_10": 0.0387
+      },
+      "64 factors, alpha 5": {
+        "customers": 1478,
+        "hit_rate_at_10": 0.3911,
+        "precision_at_10": 0.061,
+        "recall_at_10": 0.0503
+      },
+      "64 factors, alpha 15": {
+        "customers": 1478,
+        "hit_rate_at_10": 0.3457,
+        "precision_at_10": 0.0523,
+        "recall_at_10": 0.0461
+      }
+    },
+    "chosen": "64 factors, alpha 5",
+    "test": {
+      "Most bought lately": {
+        "customers": 2192,
+        "hit_rate_at_10": 0.2984,
+        "precision_at_10": 0.049,
+        "recall_at_10": 0.0215
+      },
+      "Bought by similar customers": {
+        "customers": 2192,
+        "hit_rate_at_10": 0.3641,
+        "precision_at_10": 0.0613,
+        "recall_at_10": 0.0345
+      },
+      "Implicit ALS": {
+        "customers": 2192,
+        "hit_rate_at_10": 0.4183,
+        "precision_at_10": 0.069,
+        "recall_at_10": 0.0402
+      }
+    },
+    "products": 4444
+  },
+  "note": "The season feature was added after a first look at the test window showed every model forecasting too little; read that row as exploratory."
+}
