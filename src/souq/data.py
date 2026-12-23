@@ -83,11 +83,11 @@ def convert(raw: bytes) -> pa.Table:
 
 
 def fetch(folder: Path) -> Path:
-    """Download and convert once. The Parquet file records which source it came from."""
+    """Download and convert once, into `folder`. The Parquet file records its source."""
     folder.mkdir(parents=True, exist_ok=True)
     out = folder / "lines.parquet"
     if out.exists() and pq.read_metadata(out).metadata.get(b"source_sha256") == SHA256.encode():
-        return out
+        return folder
     table = convert(download(SOURCE, SHA256))
     if table.num_rows != ROWS:
         raise ValueError(f"expected {ROWS} lines, found {table.num_rows}")
@@ -95,7 +95,7 @@ def fetch(folder: Path) -> Path:
     partial = out.with_suffix(".part")
     pq.write_table(table, partial)
     partial.replace(out)
-    return out
+    return folder
 
 
 def connect(folder: Path) -> duckdb.DuckDBPyConnection:
