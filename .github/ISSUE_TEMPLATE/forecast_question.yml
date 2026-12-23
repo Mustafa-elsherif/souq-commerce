@@ -1,0 +1,11 @@
+name: A forecast or a pick looks wrong
+description: A customer, product or number that does not match what you expected
+labels: [model]
+body:
+  - type: input
+    id: where
+    attributes: { label: Customer number and day }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: What looks wrong, and why }
