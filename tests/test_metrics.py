@@ -21,5 +21,5 @@ def test_returning_summary():
     p = rng.random(3000)
     y = (rng.random(3000) < p).astype(int)
     out = metrics.returning(y, p)
-    assert out["calibration_error"] < 0.03 and 0.7 < out["auc"] < 0.8
+    assert out["calibration_error"] < 0.03 and 0.78 < out["auc"] < 0.86  # theory: 0.83
     assert out["auc_ci95"][0] < out["auc"] < out["auc_ci95"][1]
