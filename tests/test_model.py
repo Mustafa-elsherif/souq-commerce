@@ -42,8 +42,13 @@ def test_probabilistic_forecasts_are_sensible():
     m = model.Probabilistic(s)
     back, spend = m.returning(s), m.spend(s)
     assert ((back >= 0) & (back <= 1)).all() and (spend >= 0).all()
-    busy = s.column("purchase_days") >= 8
-    assert back[busy].mean() > back[~busy].mean()
+    recent = Snapshot(s.cutoff, s.customer[:2], s.x[:2].copy(), s.future_days[:2], s.spend[:2])
+    recent.x[:, NAMES.index("repeat_days")] = 5
+    recent.x[:, NAMES.index("purchase_days")] = 6
+    recent.x[:, NAMES.index("age")] = 400
+    recent.x[:, NAMES.index("span")] = [390, 100]  # same history, one has gone quiet
+    lively, quiet = m.returning(recent)
+    assert lively > quiet
 
 
 @pytest.mark.parametrize("make", [model.returning, model.spending])
