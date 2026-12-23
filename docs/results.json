@@ -1,16 +1,16 @@
 {
   "cleaning": {
     "lines": {
-      "sale": 1003340,
-      "stock move": 5962,
-      "service": 5820,
       "duplicate": 11812,
+      "service": 5820,
       "return": 17914,
-      "overlap": 22523
+      "overlap": 22523,
+      "sale": 1003340,
+      "stock move": 5962
     },
     "value": {
-      "service": -71901.95,
       "duplicate": 54228.42,
+      "service": -71901.95,
       "return": -716425.97,
       "overlap": 377488.45,
       "sale": 19643861.62,
@@ -24,6 +24,7 @@
     },
     "sales_without_a_customer": 226761
   },
+  "chosen_on_validation": "BG/NBD and Gamma-Gamma",
   "validation": {
     "cutoff": "2011-06-11",
     "training_cutoffs": 10,
@@ -68,7 +69,7 @@
           "actual_share": 0.3203
         },
         "spend": {
-          "forecast_total": 1914933.9,
+          "forecast_total": 1914933.53,
           "actual_total": 1653282.02,
           "total_ratio": 1.1583,
           "mean_abs_error": 293.71,
@@ -82,51 +83,51 @@
       },
       "Trees": {
         "returning": {
-          "auc": 0.8069,
+          "auc": 0.8096,
           "auc_ci95": [
-            0.7936,
-            0.8188
+            0.7969,
+            0.8216
           ],
-          "brier": 0.1557,
-          "calibration_error": 0.0333,
-          "mean_forecast": 0.3412,
+          "brier": 0.155,
+          "calibration_error": 0.0275,
+          "mean_forecast": 0.3425,
           "actual_share": 0.3203
         },
         "spend": {
-          "forecast_total": 1462606.78,
+          "forecast_total": 1459171.11,
           "actual_total": 1653282.02,
-          "total_ratio": 0.8847,
-          "mean_abs_error": 270.67,
-          "spearman": 0.516,
-          "top_tenth_capture": 0.6603,
+          "total_ratio": 0.8826,
+          "mean_abs_error": 272.3,
+          "spearman": 0.5161,
+          "top_tenth_capture": 0.658,
           "top_tenth_capture_ci95": [
-            0.5935,
-            0.7151
+            0.5895,
+            0.7127
           ]
         }
       },
       "Trees with the window's season": {
         "returning": {
-          "auc": 0.8123,
+          "auc": 0.814,
           "auc_ci95": [
-            0.7994,
-            0.8239
+            0.8011,
+            0.8256
           ],
-          "brier": 0.1706,
-          "calibration_error": 0.1213,
-          "mean_forecast": 0.4416,
+          "brier": 0.1685,
+          "calibration_error": 0.1165,
+          "mean_forecast": 0.4368,
           "actual_share": 0.3203
         },
         "spend": {
-          "forecast_total": 2109122.91,
+          "forecast_total": 2136802.81,
           "actual_total": 1653282.02,
-          "total_ratio": 1.2757,
-          "mean_abs_error": 309.05,
-          "spearman": 0.5298,
-          "top_tenth_capture": 0.6727,
+          "total_ratio": 1.2925,
+          "mean_abs_error": 314.83,
+          "spearman": 0.5272,
+          "top_tenth_capture": 0.668,
           "top_tenth_capture_ci95": [
-            0.6093,
-            0.7258
+            0.6057,
+            0.7229
           ]
         }
       }
@@ -136,9 +137,9 @@
       "alpha": 69.80146,
       "a": 0.13874,
       "b": 5.54209,
-      "p": 2.57735,
-      "q": 3.4614,
-      "gamma": 381.73928
+      "p": 2.57733,
+      "q": 3.46141,
+      "gamma": 381.74322
     }
   },
   "test": {
@@ -185,7 +186,7 @@
           "actual_share": 0.4351
         },
         "spend": {
-          "forecast_total": 1862357.73,
+          "forecast_total": 1862357.7,
           "actual_total": 2808039.41,
           "total_ratio": 0.6632,
           "mean_abs_error": 392.79,
@@ -199,51 +200,51 @@
       },
       "Trees": {
         "returning": {
-          "auc": 0.7965,
+          "auc": 0.7978,
           "auc_ci95": [
-            0.7842,
-            0.8079
+            0.7853,
+            0.8093
           ],
-          "brier": 0.1912,
-          "calibration_error": 0.1042,
-          "mean_forecast": 0.331,
+          "brier": 0.1904,
+          "calibration_error": 0.1025,
+          "mean_forecast": 0.3326,
           "actual_share": 0.4351
         },
         "spend": {
-          "forecast_total": 1723323.57,
+          "forecast_total": 1731722.54,
           "actual_total": 2808039.41,
-          "total_ratio": 0.6137,
-          "mean_abs_error": 384.86,
-          "spearman": 0.5675,
-          "top_tenth_capture": 0.6136,
+          "total_ratio": 0.6167,
+          "mean_abs_error": 390.47,
+          "spearman": 0.5667,
+          "top_tenth_capture": 0.6139,
           "top_tenth_capture_ci95": [
-            0.5499,
-            0.6682
+            0.5505,
+            0.667
           ]
         }
       },
       "Trees with the window's season": {
         "returning": {
-          "auc": 0.7939,
+          "auc": 0.7941,
           "auc_ci95": [
-            0.7813,
-            0.8048
+            0.7822,
+            0.8052
           ],
-          "brier": 0.1828,
-          "calibration_error": 0.0426,
-          "mean_forecast": 0.4723,
+          "brier": 0.1829,
+          "calibration_error": 0.0429,
+          "mean_forecast": 0.4726,
           "actual_share": 0.4351
         },
         "spend": {
-          "forecast_total": 2684263.72,
+          "forecast_total": 2674609.9,
           "actual_total": 2808039.41,
-          "total_ratio": 0.9559,
-          "mean_abs_error": 424.39,
-          "spearman": 0.5592,
-          "top_tenth_capture": 0.5918,
+          "total_ratio": 0.9525,
+          "mean_abs_error": 420.11,
+          "spearman": 0.5632,
+          "top_tenth_capture": 0.5949,
           "top_tenth_capture_ci95": [
-            0.5269,
-            0.6528
+            0.5316,
+            0.6552
           ]
         }
       }
@@ -253,9 +254,9 @@
       "alpha": 66.79543,
       "a": 0.16071,
       "b": 3.33291,
-      "p": 2.5286,
-      "q": 3.55002,
-      "gamma": 396.46109
+      "p": 2.52861,
+      "q": 3.55001,
+      "gamma": 396.45937
     }
   },
   "recommendations": {

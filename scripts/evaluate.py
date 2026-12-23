@@ -19,6 +19,7 @@ from souq import recommend as rec
 ROOT = Path(__file__).resolve().parent.parent
 VALID, TEST = "2011-06-11", "2011-09-10"
 FIRST = "2010-06-11"  # six months of history before the first training cutoff
+EXPLORATORY = "Trees with the window's season"
 GRID = [(f, a, 5.0) for f in (32, 64) for a in (5.0, 15.0)]
 
 
@@ -98,8 +99,11 @@ def main() -> dict:
     valid, _ = customer_models(db, VALID)
     test, kept = customer_models(db, TEST)
     recs, picks = recommendations(db)
+    honest = [k for k in valid["models"] if k != EXPLORATORY]
+    chosen = max(honest, key=lambda k: valid["models"][k]["returning"]["auc"])
     report = {
         "cleaning": cleaning,
+        "chosen_on_validation": chosen,
         "validation": valid,
         "test": test,
         "recommendations": recs,
@@ -118,10 +122,10 @@ def main() -> dict:
         x=t.x,
         returned=t.returned,
         spend=t.spend,
-        p=fc["Trees"][0],
-        expected=fc["Trees"][1],
-        p_bg=fc["BG/NBD and Gamma-Gamma"][0],
-        expected_bg=fc["BG/NBD and Gamma-Gamma"][1],
+        p=fc[chosen][0],
+        expected=fc[chosen][1],
+        p_trees=fc["Trees"][0],
+        expected_trees=fc["Trees"][1],
         rec_customers=b.customers,
         rec_products=b.products,
         picks=picks["picks"],
