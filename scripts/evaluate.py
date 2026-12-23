@@ -90,7 +90,11 @@ def recommendations(db) -> tuple[dict, dict]:
         "test": {k: rec.evaluate(v, test, rows) for k, v in picks.items()},
         "products": int(len(test.products)),
     }
-    return report, {"baskets": test, "picks": rec.top(als.scores(everyone), test, everyone)}
+    picked = rec.top(als.scores(everyone), test, everyone)
+    reasons = np.array(
+        [[als.because(test.bought[u].indices, j) for j in row[:6]] for u, row in enumerate(picked)]
+    )
+    return report, {"baskets": test, "picks": picked, "reasons": reasons}
 
 
 def main() -> dict:
@@ -129,6 +133,7 @@ def main() -> dict:
         rec_customers=b.customers,
         rec_products=b.products,
         picks=picks["picks"],
+        reasons=picks["reasons"],
         new_rows=np.array(sorted(b.new)),
         new_items=np.array([",".join(map(str, sorted(b.new[r]))) for r in sorted(b.new)]),
     )
