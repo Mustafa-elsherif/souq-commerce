@@ -106,6 +106,9 @@ def connect(folder: Path) -> duckdb.DuckDBPyConnection:
     if pq.read_metadata(path).metadata.get(b"source_sha256") != SHA256.encode():
         raise ValueError(f"{path} was not made from the pinned source")
     db = duckdb.connect()
+    # One thread: sums of money then always add up in the same order, so every run gives
+    # the same features to the last digit, and the same trees.
+    db.execute("SET threads = 1")
     db.execute("CREATE TABLE raw AS SELECT * FROM read_parquet(?)", [str(path)])
     db.execute("SET enable_external_access = false")
     db.execute("SET lock_configuration = true")

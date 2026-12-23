@@ -1,20 +1,20 @@
 {
   "cleaning": {
     "lines": {
+      "sale": 1003340,
+      "stock move": 5962,
       "duplicate": 11812,
       "service": 5820,
       "return": 17914,
-      "overlap": 22523,
-      "sale": 1003340,
-      "stock move": 5962
+      "overlap": 22523
     },
     "value": {
+      "sale": 19643861.62,
+      "stock move": 0.0,
       "duplicate": 54228.42,
       "service": -71901.95,
       "return": -716425.97,
-      "overlap": 377488.45,
-      "sale": 19643861.62,
-      "stock move": 0.0
+      "overlap": 377488.45
     },
     "sales_with_a_customer": {
       "lines": 776579,
@@ -69,7 +69,7 @@
           "actual_share": 0.3203
         },
         "spend": {
-          "forecast_total": 1914933.53,
+          "forecast_total": 1914934.08,
           "actual_total": 1653282.02,
           "total_ratio": 1.1583,
           "mean_abs_error": 293.71,
@@ -83,51 +83,51 @@
       },
       "Trees": {
         "returning": {
-          "auc": 0.8096,
+          "auc": 0.8077,
           "auc_ci95": [
-            0.7969,
-            0.8216
+            0.7948,
+            0.8197
           ],
-          "brier": 0.155,
-          "calibration_error": 0.0275,
-          "mean_forecast": 0.3425,
+          "brier": 0.1552,
+          "calibration_error": 0.0272,
+          "mean_forecast": 0.3413,
           "actual_share": 0.3203
         },
         "spend": {
-          "forecast_total": 1459171.11,
+          "forecast_total": 1454075.36,
           "actual_total": 1653282.02,
-          "total_ratio": 0.8826,
-          "mean_abs_error": 272.3,
-          "spearman": 0.5161,
-          "top_tenth_capture": 0.658,
+          "total_ratio": 0.8795,
+          "mean_abs_error": 274.71,
+          "spearman": 0.5159,
+          "top_tenth_capture": 0.6613,
           "top_tenth_capture_ci95": [
-            0.5895,
-            0.7127
+            0.5912,
+            0.7157
           ]
         }
       },
       "Trees with the window's season": {
         "returning": {
-          "auc": 0.814,
+          "auc": 0.8134,
           "auc_ci95": [
-            0.8011,
-            0.8256
+            0.8008,
+            0.8246
           ],
-          "brier": 0.1685,
-          "calibration_error": 0.1165,
-          "mean_forecast": 0.4368,
+          "brier": 0.1668,
+          "calibration_error": 0.1105,
+          "mean_forecast": 0.4309,
           "actual_share": 0.3203
         },
         "spend": {
-          "forecast_total": 2136802.81,
+          "forecast_total": 2197035.53,
           "actual_total": 1653282.02,
-          "total_ratio": 1.2925,
-          "mean_abs_error": 314.83,
-          "spearman": 0.5272,
-          "top_tenth_capture": 0.668,
+          "total_ratio": 1.3289,
+          "mean_abs_error": 323.14,
+          "spearman": 0.5324,
+          "top_tenth_capture": 0.6713,
           "top_tenth_capture_ci95": [
-            0.6057,
-            0.7229
+            0.6111,
+            0.7251
           ]
         }
       }
@@ -137,9 +137,9 @@
       "alpha": 69.80146,
       "a": 0.13874,
       "b": 5.54209,
-      "p": 2.57733,
-      "q": 3.46141,
-      "gamma": 381.74322
+      "p": 2.57736,
+      "q": 3.46139,
+      "gamma": 381.73452
     }
   },
   "test": {
@@ -186,7 +186,7 @@
           "actual_share": 0.4351
         },
         "spend": {
-          "forecast_total": 1862357.7,
+          "forecast_total": 1862357.8,
           "actual_total": 2808039.41,
           "total_ratio": 0.6632,
           "mean_abs_error": 392.79,
@@ -200,51 +200,51 @@
       },
       "Trees": {
         "returning": {
-          "auc": 0.7978,
+          "auc": 0.7954,
           "auc_ci95": [
-            0.7853,
-            0.8093
+            0.7827,
+            0.8075
           ],
-          "brier": 0.1904,
-          "calibration_error": 0.1025,
-          "mean_forecast": 0.3326,
+          "brier": 0.1915,
+          "calibration_error": 0.1037,
+          "mean_forecast": 0.3314,
           "actual_share": 0.4351
         },
         "spend": {
-          "forecast_total": 1731722.54,
+          "forecast_total": 1712489.45,
           "actual_total": 2808039.41,
-          "total_ratio": 0.6167,
-          "mean_abs_error": 390.47,
-          "spearman": 0.5667,
-          "top_tenth_capture": 0.6139,
+          "total_ratio": 0.6099,
+          "mean_abs_error": 385.76,
+          "spearman": 0.5694,
+          "top_tenth_capture": 0.5965,
           "top_tenth_capture_ci95": [
-            0.5505,
-            0.667
+            0.5322,
+            0.6569
           ]
         }
       },
       "Trees with the window's season": {
         "returning": {
-          "auc": 0.7941,
+          "auc": 0.7952,
           "auc_ci95": [
-            0.7822,
-            0.8052
+            0.784,
+            0.806
           ],
           "brier": 0.1829,
-          "calibration_error": 0.0429,
-          "mean_forecast": 0.4726,
+          "calibration_error": 0.0472,
+          "mean_forecast": 0.4767,
           "actual_share": 0.4351
         },
         "spend": {
-          "forecast_total": 2674609.9,
+          "forecast_total": 2653587.58,
           "actual_total": 2808039.41,
-          "total_ratio": 0.9525,
-          "mean_abs_error": 420.11,
-          "spearman": 0.5632,
-          "top_tenth_capture": 0.5949,
+          "total_ratio": 0.945,
+          "mean_abs_error": 422.16,
+          "spearman": 0.5622,
+          "top_tenth_capture": 0.5884,
           "top_tenth_capture_ci95": [
-            0.5316,
-            0.6552
+            0.5249,
+            0.6501
           ]
         }
       }
@@ -254,9 +254,9 @@
       "alpha": 66.79543,
       "a": 0.16071,
       "b": 3.33291,
-      "p": 2.52861,
+      "p": 2.52862,
       "q": 3.55001,
-      "gamma": 396.45937
+      "gamma": 396.45767
     }
   },
   "recommendations": {
