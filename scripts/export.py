@@ -72,6 +72,7 @@ def main() -> dict:
         row = rec_row[cust]
         later = new.get(row, set())
         picks = saved["picks"][row][:6]
+        why = saved["reasons"][row]
         listed.append(
             {
                 "id": cust,
@@ -85,8 +86,12 @@ def main() -> dict:
                 "outside_uk": bool(s.column("outside_uk")[k]),
                 "history": [round(history.get(cust, {}).get(mo, 0.0)) for mo in months],
                 "picks": [
-                    {"name": names.get(products[j], products[j]).title(), "bought": int(j) in later}
-                    for j in picks
+                    {
+                        "name": names.get(products[j], products[j]).title(),
+                        "because": names.get(products[w], products[w]).title(),
+                        "bought": int(j) in later,
+                    }
+                    for j, w in zip(picks, why, strict=True)
                 ],
                 "new_products_bought": len(later),
             }
