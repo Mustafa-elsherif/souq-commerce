@@ -88,9 +88,9 @@ class ALS:
     def fit(
         cls,
         bought: sparse.csr_matrix,
-        factors: int = 48,
-        reg: float = 0.1,
-        alpha: float = 15.0,
+        factors: int = 64,
+        reg: float = 5.0,
+        alpha: float = 5.0,
         rounds: int = 12,
         seed: int = 0,
     ) -> ALS:
