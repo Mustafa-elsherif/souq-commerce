@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Souq customer forecasts</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="room" aria-hidden="true"></div>
+<main class="stage">
+  <nav class="rail glass" aria-label="Sections">
+    <a href="#overview" class="on" aria-label="Overview"><svg viewBox="0 0 24 24"><path d="M4 10 6 4h12l2 6z"/><path d="M5 10v10h14V10"/></svg></a>
+    <a href="#sales" aria-label="Sales"><svg viewBox="0 0 24 24"><path d="M3 17l5-6 4 3 8-9"/><path d="M3 21h18"/></svg></a>
+    <a href="#people" aria-label="Customers"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-4 3-6 6-6s6 2 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14c3 0 5 2 5 5"/></svg></a>
+    <a href="#models" aria-label="Accuracy"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></a>
+    <a href="https://github.com/Mustafa-elsherif/souq-commerce" aria-label="Source code"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg></a>
+  </nav>
+
+  <div class="board">
+    <header class="top glass" id="overview">
+      <div>
+        <h1>Souq <span lang="ar">سوق</span></h1>
+        <p>Which customers of an online gift shop will buy again in the 90 days from 10 September 2011, how much they will spend, and what to show them next. Every forecast here was made from what the shop knew that morning.</p>
+      </div>
+    </header>
+
+    <section class="figures" aria-label="Key figures">
+      <article class="glass tile"><h2>Customers with a history</h2><p class="big" id="t-customers">–</p><p class="note">anyone who had bought before 10 September</p></article>
+      <article class="glass tile"><h2>Bought again</h2><p class="big" id="t-back">–</p><p class="note" id="t-back-note"></p></article>
+      <article class="glass tile"><h2>Their sales in the 90 days</h2><p class="big" id="t-sales">–</p><p class="note" id="t-sales-note"></p></article>
+      <article class="glass tile"><h2>Top tenth's share</h2><p class="big" id="t-capture">–</p><p class="note">of the sales came from the tenth forecast to spend most</p></article>
+    </section>
+
+    <section id="sales" class="glass panel sales-panel">
+      <div class="panel-head"><h2>Sales by week</h2><p class="note">customers with a number; shaded: the 90 days forecast</p></div>
+      <svg id="weeks" class="chart" role="img" aria-label="Weekly sales"></svg>
+      <p class="legend"><span class="k l1"></span>Sales, cleaned <span class="k l3"></span>As the raw file counts them</p>
+    </section>
+
+    <section class="glass panel quality-panel">
+      <h2>What cleaning found</h2>
+      <ul id="quality" class="quality"></ul>
+    </section>
+
+    <section id="people" class="glass panel people-panel">
+      <h2>Expected to spend most</h2>
+      <input class="search" id="find" type="search" placeholder="Find a customer number" inputmode="numeric" aria-label="Find a customer number">
+      <ul id="people-list" class="people"></ul>
+    </section>
+
+    <section class="glass panel detail-panel" aria-live="polite">
+      <div class="panel-head"><h2 id="d-title">Customer</h2><p class="note" id="d-note"></p></div>
+      <div class="facts4" id="d-facts"></div>
+      <svg id="history" class="chart small" role="img" aria-label="Monthly spend"></svg>
+      <h2 class="sub">Show them next</h2>
+      <ul id="picks" class="picks"></ul>
+      <p class="note">Products this customer had never bought, ranked by implicit ALS. Green: bought within the 90 days.</p>
+    </section>
+
+    <section class="glass panel scatter-panel">
+      <div class="panel-head"><h2>Chance of buying against expected spend</h2><p class="note">700 customers; across: chance of buying</p></div>
+      <svg id="scatter" class="chart" role="img" aria-label="Customers by chance of buying and expected spend"></svg>
+      <p class="legend"><span class="k dot-yes"></span>Bought again <span class="k dot-no"></span>Did not</p>
+    </section>
+
+    <section id="models" class="glass panel models-panel">
+      <h2>Can you trust it?</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">Customer model</th><th scope="col">AUC</th><th scope="col">Forecast ÷ actual</th><th scope="col">Top tenth</th></tr></thead>
+        <tbody id="model-rows"></tbody>
+      </table></div>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">Recommender, 10 picks</th><th scope="col">One or more bought</th><th scope="col">Picks bought</th></tr></thead>
+        <tbody id="rec-rows"></tbody>
+      </table></div>
+      <p class="note" id="models-note"></p>
+    </section>
+  </div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
