@@ -27,7 +27,7 @@ The double count is the important one. Most analyses of this dataset load both s
 
 | | Cutoff | Forecast window | Training cutoffs |
 |---|---|---|---|
-| Validation | 11 June 2011 | to 8 September 2011 | every 30 days from 11 June 2010 to 13 March 2011 |
-| Test | 10 September 2011 | to 8 December 2011 | every 30 days from 11 June 2010 to 12 June 2011 |
+| Validation | 11 June 2011 | to 8 September 2011 | every 30 days from 11 June 2010 to 8 March 2011 (10) |
+| Test | 10 September 2011 | to 8 December 2011 | every 30 days from 11 June 2010 to 6 June 2011 (13) |
 
 Every training window ends before its cutoff, so no model sees a purchase after the day it forecasts from.
