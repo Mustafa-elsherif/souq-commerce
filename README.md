@@ -8,7 +8,7 @@ Forecasts which customers of an online shop will buy again in the next 90 days a
 
 Two years of a UK gift shop's invoices: 1,067,371 lines, 5,942 customers and 5,304 product codes. BG/NBD and Gamma-Gamma are written out from the papers, gradient-boosted trees are trained on thirteen monthly snapshots, and implicit ALS learns each customer's taste. Everything is tested on the run-up to Christmas 2011, a window no choice was made on.
 
-[**Open the dashboard**](https://mustafa-elsherif.github.io/souq-commerce/) · [Findings](docs/findings.md)
+[**Open the dashboard**](https://mustafa-elsherif.github.io/souq-commerce/) · [Evaluation](docs/evaluation.md) · [Model card](docs/model_card.md)
 
 ![The dashboard over Khan el-Khalili: sales by week, what cleaning found, the customers expected to spend most and the next products to show customer 18102](docs/images/shop.webp)
 
