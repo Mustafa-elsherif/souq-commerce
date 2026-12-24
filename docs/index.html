@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Souq customer forecasts</title>
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -22,10 +22,14 @@
 
   <div class="board">
     <header class="top glass" id="overview">
-      <div>
+      <div class="title">
         <h1>Souq <span lang="ar">سوق</span></h1>
         <p>Which customers of an online gift shop will buy again in the 90 days from 10 September 2011, how much they will spend, and what to show them next. Every forecast here was made from what the shop knew that morning.</p>
       </div>
+      <figure class="shot">
+        <img src="photos/sign.webp" alt="A blue enamel street sign in Khan el-Khalili, Cairo, reading Sekket el Kahwa in Arabic and Latin letters" width="1280" height="683">
+        <figcaption>Sekket el Kahwa, Khan el-Khalili. Djehouty, CC BY-SA 4.0</figcaption>
+      </figure>
     </header>
 
     <section class="figures" aria-label="Key figures">
@@ -81,6 +85,7 @@
     </section>
   </div>
 </main>
+<footer class="credit">Data: Daqing Chen, Online Retail II, UCI Machine Learning Repository, CC BY 4.0. Photograph: a street sign in Khan el-Khalili by Djehouty, CC BY-SA 4.0, Wikimedia Commons. Type: El Messiri and Nunito Sans, SIL Open Font License. Built by <a href="https://github.com/Mustafa-elsherif">Mustafa ElSherif</a>.</footer>
 <script src="app.js"></script>
 </body>
 </html>
