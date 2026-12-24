@@ -12,7 +12,7 @@ Two years of a UK gift shop's invoices: 1,067,371 lines, 5,942 customers and 5,3
 
 ![The dashboard over Khan el-Khalili: sales by week, what cleaning found, the customers expected to spend most and the next products to show customer 18102](docs/images/shop.webp)
 
-*Souq* (سوق) is Arabic for a market. The dashboard is glass over Khan el-Khalili, Cairo's old bazaar: a blue enamel street sign from one of its lanes sits in the header, and the lane itself is out of focus behind every panel. Headings and figures are set in El Messiri, a typeface drawn for Arabic and Latin together, with Nunito Sans for the text.
+*Souq* (سوق) is Arabic for a market. The dashboard is glass over Khan el-Khalili, Cairo's old bazaar: a blue enamel street sign from one of its lanes sits in the header, and the bazaar's hanging glass lanterns are out of focus behind every panel. Headings and figures are set in El Messiri, a typeface drawn for Arabic and Latin together, with Nunito Sans for the text.
 
 <p align="center"><img src="docs/images/phone.webp" width="300" alt="The dashboard on a phone"></p>
 
@@ -68,4 +68,4 @@ See [data](docs/DATA.md), [evaluation](docs/evaluation.md), [architecture](docs/
 
 ## Credits
 
-Data: Daqing Chen, Online Retail II, UCI Machine Learning Repository (2019), CC BY 4.0, via the `allanvc/onlineretail2` R package. Models: Fader, Hardie and Lee (2005); Hu, Koren and Volinsky (2008). Photograph: a street sign in Khan el-Khalili by Djehouty, CC BY-SA 4.0. Typefaces: El Messiri and Nunito Sans, SIL Open Font License. See [CREDITS.md](CREDITS.md). Code: MIT, Mustafa ElSherif.
+Data: Daqing Chen, Online Retail II, UCI Machine Learning Repository (2019), CC BY 4.0, via the `allanvc/onlineretail2` R package. Models: Fader, Hardie and Lee (2005); Hu, Koren and Volinsky (2008). Photographs: a street sign in Khan el-Khalili by Djehouty and glassware in the bazaar by Sarbast T. Hameed, both CC BY-SA 4.0. Typefaces: El Messiri and Nunito Sans, SIL Open Font License. See [CREDITS.md](CREDITS.md). Code: MIT, Mustafa ElSherif.
