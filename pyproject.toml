@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "souq-commerce"
-version = "0.1.0"
+version = "0.2.0"
 description = "Which customers will come back, what they will spend, and what to show them next"
 readme = "README.md"
 requires-python = ">=3.11"
