@@ -23,6 +23,8 @@ Two years of a UK gift shop's invoices: 1,067,371 lines, 5,942 customers and 5,3
 - **Nothing that ignores the season gets the total right**: every such model forecast about a third too little for the autumn. The tenth of customers each expected to spend most still made about 60% of the sales.
 - **Implicit ALS finds what customers will buy for the first time**: for 42% of them, at least one of ten picks was bought, against 30% for the best sellers.
 
+![Of ten suggestions, how many are bought?. Share of picks bought in the next 90 days.](docs/diagrams/results.webp)
+
 | On the 90 days from 10 September 2011 | |
 |---|---|
 | Customers with a history | 5,256, of whom 44% bought again |
@@ -50,6 +52,8 @@ python -m http.server --directory docs 8000
 To repeat the evaluation: `pip install -e ".[dev]"`, `python scripts/evaluate.py` (about 75 seconds), `python scripts/export.py`, `pytest`.
 
 ## How it works
+
+![How it works. 1,067,371 lines: Two years of a gift shop. Clean-up: Overlaps, copies, returns and stock moves. 19 facts: About each customer, as of the cutoff day. Two families: BG/NBD from the paper, and boosted trees. Picks: With the reason beside each one.](docs/diagrams/how-it-works.webp)
 
 | Step | File |
 |---|---|
